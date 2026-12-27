@@ -19,7 +19,7 @@ class OnboardingPage extends StatelessWidget {
     return Center(
       child: CircleAvatar(
         radius: 80,
-        backgroundColor: color.withOpacity(0.15),
+        backgroundColor: color.withValues(alpha: 0.15),
         child: Icon(icon, size: 80, color: color),
       ),
     );

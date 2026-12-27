@@ -19,7 +19,7 @@ class ProductCard extends StatelessWidget {
             Expanded(
               child: Container(
                 width: double.infinity,
-                color: product.color.withOpacity(0.2),
+                color: product.color.withValues(alpha: 0.2),
                 child: Icon(product.icon, size: 56, color: product.color),
               ),
             ),
