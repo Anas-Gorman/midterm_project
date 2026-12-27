@@ -1,6 +1,7 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
+
 import 'onboarding_page.dart';
 
 class SplashPage extends StatefulWidget {
@@ -40,15 +41,19 @@ class _SplashPageState extends State<SplashPage> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            const Icon(Icons.shopping_bag, size: 100, color: Colors.white)
-                .animate()
-                .fadeIn(duration: 800.ms)
-                .scale(),
+            const Icon(
+              Icons.shopping_bag,
+              size: 100,
+              color: Colors.white,
+            ).animate().fadeIn(duration: 800.ms).scale(),
             const SizedBox(height: 16),
             Text(
               'app_name'.tr(),
               style: const TextStyle(
-                  color: Colors.white, fontSize: 28, fontWeight: FontWeight.bold),
+                color: Colors.white,
+                fontSize: 28,
+                fontWeight: FontWeight.bold,
+              ),
             ).animate().fadeIn(delay: 500.ms),
           ],
         ),

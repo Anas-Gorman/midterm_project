@@ -1,6 +1,7 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:introduction_screen/introduction_screen.dart';
+
 import 'login_page.dart';
 
 class OnboardingPage extends StatelessWidget {
@@ -48,7 +49,10 @@ class OnboardingPage extends StatelessWidget {
       showSkipButton: true,
       skip: Text('skip'.tr()),
       next: Text('next'.tr()),
-      done: Text('done'.tr(), style: const TextStyle(fontWeight: FontWeight.bold)),
+      done: Text(
+        'done'.tr(),
+        style: const TextStyle(fontWeight: FontWeight.bold),
+      ),
       onSkip: () => _goToLogin(context),
       onDone: () => _goToLogin(context),
     );

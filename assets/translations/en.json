@@ -24,5 +24,13 @@
   "language": "Language",
   "dark_mode": "Dark mode",
   "price": "Price",
-  "description": "Description"
+  "description": "Description",
+  "google": "Continue with Google",
+  "logout": "Log out",
+  "retry": "Try again",
+  "err_wrong": "Wrong email or password",
+  "err_used": "This email is already used",
+  "err_weak": "Password must be at least 6 characters",
+  "err_email": "This email is not valid",
+  "err_general": "Check your fields and connection, then try again"
 }

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../models/product.dart';
 
 class ProductCard extends StatelessWidget {
@@ -17,10 +18,12 @@ class ProductCard extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Expanded(
-              child: Container(
+              child: Image.network(
+                product.thumbnail,
                 width: double.infinity,
-                color: product.color.withValues(alpha: 0.2),
-                child: Icon(product.icon, size: 56, color: product.color),
+                fit: BoxFit.contain,
+                errorBuilder: (_, __, ___) =>
+                    const Center(child: Icon(Icons.broken_image)),
               ),
             ),
             Padding(
@@ -28,8 +31,12 @@ class ProductCard extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(product.name,
-                      style: const TextStyle(fontWeight: FontWeight.bold)),
+                  Text(
+                    product.title,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: const TextStyle(fontWeight: FontWeight.bold),
+                  ),
                   const SizedBox(height: 4),
                   Text('\$${product.price}'),
                 ],
